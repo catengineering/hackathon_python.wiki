@@ -38,3 +38,10 @@ execute_script:
 * https://docs.microsoft.com/en-us/azure/virtual-machines/linux/run-command
 * https://docs.microsoft.com/en-us/python/api/azure-mgmt-compute/azure.mgmt.compute.v2019_03_01.operations.virtualmachinesoperations?view=azure-python
 
+create_mysql_database:
+* https://docs.microsoft.com/en-us/azure/mysql/quickstart-create-mysql-server-database-using-azure-cli
+* https://docs.microsoft.com/en-us/python/api/overview/azure/postgresql-mysql?view=azure-python
+
+create_storage_account:
+* https://github.com/Azure-Samples/storage-python-manage
+* https://docs.microsoft.com/en-us/python/api/azure-mgmt-storage/azure.mgmt.storage.v2019_04_01.storagemanagementclient?view=azure-python
